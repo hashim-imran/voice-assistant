@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #060911;
+  color: #f3f4f6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+@keyframes orbBreathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes orbListen {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes orbSpeak {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.08);
+  }
+  50% {
+    transform: scale(0.98);
+  }
+  75% {
+    transform: scale(1.11);
+  }
+}
+
+@keyframes ringSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ringSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rippleOut {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.orb-idle {
+  animation: orbBreathe 4.2s ease-in-out infinite;
+}
+
+.orb-listening {
+  animation: orbListen 1.2s ease-in-out infinite;
+}
+
+.orb-thinking {
+  animation: orbBreathe 1.4s ease-in-out infinite;
+}
+
+.orb-speaking {
+  animation: orbSpeak 0.9s ease-in-out infinite;
+}
+
+.ring-spin {
+  animation: ringSpin 18s linear infinite;
+}
+
+.ring-spin-fast {
+  animation: ringSpin 2.2s linear infinite;
+}
+
+.ring-spin-reverse {
+  animation: ringSpinReverse 26s linear infinite;
+}
+
+.ripple-wave {
+  animation: rippleOut 1.8s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+}
